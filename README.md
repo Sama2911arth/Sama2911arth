@@ -1,38 +1,38 @@
 # Hi, I'm Samarth Shukla 👋
- 
-Software Engineer building full-stack web and mobile applications with React, Node.js, Python, and AWS.
- 
+
+Software Developer building full-stack web and mobile applications with React, Node.js, Python, and AWS.
+
 🌐 **Portfolio:** [samarthshukla.site](https://samarthshukla.site)
 💼 **LinkedIn:** [linkedin.com/in/sama2911arth](https://linkedin.com/in/sama2911arth)
 📧 **Email:** samarthshukla994@gmail.com
- 
+
 ---
- 
+
 ## 🟢 Current Status
- 
-- **Working as:** Software Developer at **Advanced Impactor** (remote), since March 2026
-- **Previously:** SDE Intern at **Aura-AI** (remote),  September 2025 to February 2026
-- **Open to:** Software Engineer / SDE opportunities
- 
+
+- **Working as:** Software Developer at **Advanced Impactor** (remote), since September 2026
+- **Previously:** SDE Intern at **Advanced Impactor** (March to August 2026) and SDE Intern at **Aura-AI** (September 2025 to March 2026)
+- **Open to:** Software Developer / SDE opportunities
+
 ## 📌 Why is my public activity quiet?
- 
-Since I started working professionally in August 2025, almost all of my code has lived in **private company repositories** (Advanced Impactor and Aura-AI), so it does not appear on this public contribution graph. The profile is not abandoned. For what I have built and shipped, see my [portfolio](https://samarthshukla.site) and LinkedIn.
- 
+
+Since I started working professionally in September 2025, almost all of my code has lived in **private company repositories** (Advanced Impactor and Aura-AI), so it does not appear on this public contribution graph. The profile is not abandoned. For what I have built and shipped, see my [portfolio](https://samarthshukla.site) and LinkedIn.
+
 ## 🛠️ What I work on
- 
+
 - **Web platforms:** React.js, Next.js, Vite, Node.js, Express.js, REST APIs
 - **Cloud and backend:** AWS (Lambda, API Gateway, S3, EventBridge), FastAPI, Firebase
 - **Mobile:** Flutter, React Native
 - **AI/LLM:** RAG, LangChain, OpenAI Whisper, Google Gemini, OpenCV, YOLO
 - **Databases:** MongoDB, MySQL, PostgreSQL, Supabase
- 
+
 ## 🚀 Selected projects
- 
+
 - **Travisco:** AI-powered travel platform with monument recognition and contextual Q&A (React.js, FastAPI, Google Gemini, LangChain, Firebase)
 - **Video Voice Modifier:** full-stack voice conversion across 20+ languages (Next.js, FastAPI, OpenAI Whisper, Gemini)
- 
+
 ## 💻 Tech stack
- 
+
 ![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
 ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
@@ -52,8 +52,7 @@ Since I started working professionally in August 2025, almost all of my code has
 ![AWS](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white)
- 
+
 ## 📫 Let's connect
- 
+
 Open to opportunities and conversations. The best ways to reach me are [LinkedIn](https://linkedin.com/in/sama2911arth) or email.
- 
