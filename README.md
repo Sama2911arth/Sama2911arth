@@ -10,8 +10,8 @@ Software Engineer building full-stack web and mobile applications with React, No
  
 ## 🟢 Current Status
  
-- **Working as:** Software Engineer at **Advanced Impactor** (remote), since March 2026
-- **Previously:** SDE Intern at **Aura-AI** (remote), August 2025 to February 2026
+- **Working as:** Software Developer at **Advanced Impactor** (remote), since March 2026
+- **Previously:** SDE Intern at **Aura-AI** (remote),  September 2025 to February 2026
 - **Open to:** Software Engineer / SDE opportunities
  
 ## 📌 Why is my public activity quiet?
